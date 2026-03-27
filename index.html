@@ -108,79 +108,233 @@
     </footer>
         <form class="form" action="https://echo.htmlacademy.ru/" method="get">
 
-        <div class="user">
-            <ul class="user-info">
-                <li class="user-info__item">
-                    <label for="name">Nombre completo</label>
-                    <input type="text" name="name" id="name" placeholder="Escriba su nombre completo" required>
-                </li>
-                <li class="user-info__item">
-                    <label for="email">E-mail</label>
-                    <input type="email" name="email" id="email" placeholder="Escriba su correo electrónico" required>
-                </li>
-            </ul>
+    <h2>Compra de membresía / productos gym 💪</h2>
 
-            <ul class="address-date">
-                <li class="user-info__item">
-                    <label for="address">Su dirección</label>
-                    <input type="text" name="address" id="address" placeholder="Escriba su dirección">
-                </li>
-                <li class="user-info__item">
-                    <label for="date">Designar fecha de entrega</label>
-                    <input type="date" name="date" id="date">
-                </li>
-            </ul>
+    <!-- DATOS PERSONALES -->
+    <fieldset>
+        <legend>Datos personales</legend>
+
+        <div class="form-group">
+            <label for="name">Nombre completo</label>
+            <input type="text" name="name" id="name" placeholder="Ej. Juan Pérez" required>
         </div>
 
-        <div class="delivery">
-            <h3 class="delivery__title">Elija el tipo de entrega</h3>
-            <ul class="delivery-info">
-                <li class="delivery-info__item">
-                    <label for="courier">Mensajero</label>
-                    <input type="radio" name="delivery" id="courier" value="courier">
-                </li>
-                <li class="delivery-info__item">
-                    <label for="sam">Retiro presencial</label>
-                    <input type="radio" name="delivery" id="sam" value="pickup">
-                </li>
-                <li class="delivery-info__item">
-                    <label for="pochta">Mail</label>
-                    <input type="radio" name="delivery" id="pochta" value="mail">
-                </li>
-            </ul>
-
-            <h3 class="delivery__title">Elige servicios adicionales</h3>
-            <ul class="delivery-info">
-                <li class="delivery-info__item">
-                    <label for="dop1">Entrega de mensajería urgente</label>
-                    <input type="checkbox" name="extra1" id="dop1">
-                </li>
-                <li class="delivery-info__item">
-                    <label for="dop2">Alquiler de cargadores</label>
-                    <input type="checkbox" name="extra2" id="dop2">
-                </li>
-                <li class="delivery-info__item">
-                    <label for="dop3">Embalaje protegido</label>
-                    <input type="checkbox" name="extra3" id="dop3">
-                </li>
-            </ul>
+        <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" name="email" id="email" placeholder="ejemplo@email.com" required>
         </div>
 
-        <div class="select">
-            <h3 class="select__title">Deja un comentario y elige un tipo de pago</h3>
+        <div class="form-group">
+            <label for="phone">Teléfono</label>
+            <input type="tel" name="phone" id="phone" placeholder="Ej. 55 1234 5678" required>
+        </div>
+    </fieldset>
 
-            <select name="payment">
-                <option value="online">Online</option>
-                <option value="card_delivery">Tarjeta al momento de la entrega</option>
-                <option value="cash">Efectivo al momento de la entrega</option>
+    <!-- DIRECCIÓN Y ENTREGA -->
+    <fieldset>
+        <legend>Entrega</legend>
+
+        <div class="form-group">
+            <label for="address">Dirección</label>
+            <input type="text" name="address" id="address" placeholder="Calle, número, colonia">
+        </div>
+
+        <div class="form-group">
+            <label for="date">Fecha de entrega</label>
+            <input type="date" name="date" id="date">
+        </div>
+
+        <div class="form-group">
+            <label>Tipo de entrega</label>
+            <div class="options">
+                <label><input type="radio" name="delivery" value="courier"> Envío a domicilio</label>
+                <label><input type="radio" name="delivery" value="pickup"> Retiro en gym</label>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- PRODUCTO / SERVICIO -->
+    <fieldset>
+        <legend>Selecciona tu compra</legend>
+
+        <div class="form-group">
+            <label for="product">Producto o membresía</label>
+            <select name="product" id="product">
+                <option value="membresia">Membresía mensual</option>
+                <option value="proteina">Proteína</option>
+                <option value="creatina">Creatina</option>
+                <option value="ropa">Ropa deportiva</option>
             </select>
-
-            <label for="comment">Deja un comentario aquí</label>
-            <textarea name="comment" id="comment" cols="30" rows="10" placeholder="Tu comentario"></textarea>
         </div>
 
-        <button type="submit">¡Enviar!</button>
-    </form>
+        <div class="form-group">
+            <label for="plan">Tipo de plan</label>
+            <select name="plan" id="plan">
+                <option value="basico">Básico</option>
+                <option value="premium">Premium</option>
+                <option value="vip">VIP</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Objetivo fitness</label>
+            <div class="options">
+                <label><input type="checkbox" name="goal" value="musculo"> Ganar músculo</label>
+                <label><input type="checkbox" name="goal" value="perder_peso"> Perder peso</label>
+                <label><input type="checkbox" name="goal" value="resistencia"> Mejorar resistencia</label>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- EXTRAS -->
+    <fieldset>
+        <legend>Extras</legend>
+
+        <div class="options">
+            <label><input type="checkbox" name="extra1"> Entrenador personal</label>
+            <label><input type="checkbox" name="extra2"> Plan nutricional</label>
+            <label><input type="checkbox" name="extra3"> Acceso 24/7</label>
+        </div>
+    </fieldset>
+
+    <!-- PAGO -->
+    <fieldset>
+        <legend>Pago</legend>
+
+        <div class="form-group">
+            <label for="payment">Método de pago</label>
+            <select name="payment" id="payment">
+                <option value="online">Pago online</option>
+                <option value="card_delivery">Tarjeta al recibir</option>
+                <option value="cash">Efectivo</option>
+            </select>
+        </div>
+    </fieldset>
+
+    <!-- COMENTARIOS -->
+    <fieldset>
+        <legend>Comentarios</legend>
+
+        <textarea name="comment" rows="4" placeholder="¿Alguna indicación especial?"></textarea>
+    </fieldset>
+
+    <button type="submit">Finalizar compra 🚀</button>
+
+</form><form class="form" action="https://echo.htmlacademy.ru/" method="get">
+
+    <h2>Compra de membresía / productos gym 💪</h2>
+
+    <!-- DATOS PERSONALES -->
+    <fieldset>
+        <legend>Datos personales</legend>
+
+        <div class="form-group">
+            <label for="name">Nombre completo</label>
+            <input type="text" name="name" id="name" placeholder="Ej. Juan Pérez" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" name="email" id="email" placeholder="ejemplo@email.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Teléfono</label>
+            <input type="tel" name="phone" id="phone" placeholder="Ej. 55 1234 5678" required>
+        </div>
+    </fieldset>
+
+    <!-- DIRECCIÓN Y ENTREGA -->
+    <fieldset>
+        <legend>Entrega</legend>
+
+        <div class="form-group">
+            <label for="address">Dirección</label>
+            <input type="text" name="address" id="address" placeholder="Calle, número, colonia">
+        </div>
+
+        <div class="form-group">
+            <label for="date">Fecha de entrega</label>
+            <input type="date" name="date" id="date">
+        </div>
+
+        <div class="form-group">
+            <label>Tipo de entrega</label>
+            <div class="options">
+                <label><input type="radio" name="delivery" value="courier"> Envío a domicilio</label>
+                <label><input type="radio" name="delivery" value="pickup"> Retiro en gym</label>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- PRODUCTO / SERVICIO -->
+    <fieldset>
+        <legend>Selecciona tu compra</legend>
+
+        <div class="form-group">
+            <label for="product">Producto o membresía</label>
+            <select name="product" id="product">
+                <option value="membresia">Membresía mensual</option>
+                <option value="proteina">Proteína</option>
+                <option value="creatina">Creatina</option>
+                <option value="ropa">Ropa deportiva</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="plan">Tipo de plan</label>
+            <select name="plan" id="plan">
+                <option value="basico">Básico</option>
+                <option value="premium">Premium</option>
+                <option value="vip">VIP</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Objetivo fitness</label>
+            <div class="options">
+                <label><input type="checkbox" name="goal" value="musculo"> Ganar músculo</label>
+                <label><input type="checkbox" name="goal" value="perder_peso"> Perder peso</label>
+                <label><input type="checkbox" name="goal" value="resistencia"> Mejorar resistencia</label>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- EXTRAS -->
+    <fieldset>
+        <legend>Extras</legend>
+
+        <div class="options">
+            <label><input type="checkbox" name="extra1"> Entrenador personal</label>
+            <label><input type="checkbox" name="extra2"> Plan nutricional</label>
+            <label><input type="checkbox" name="extra3"> Acceso 24/7</label>
+        </div>
+    </fieldset>
+
+    <!-- PAGO -->
+    <fieldset>
+        <legend>Pago</legend>
+
+        <div class="form-group">
+            <label for="payment">Método de pago</label>
+            <select name="payment" id="payment">
+                <option value="online">Pago online</option>
+                <option value="card_delivery">Tarjeta al recibir</option>
+                <option value="cash">Efectivo</option>
+            </select>
+        </div>
+    </fieldset>
+
+    <!-- COMENTARIOS -->
+    <fieldset>
+        <legend>Comentarios</legend>
+
+        <textarea name="comment" rows="4" placeholder="¿Alguna indicación especial?"></textarea>
+    </fieldset>
+
+    <button type="submit">Finalizar compra 🚀</button>
+
+</form>
 </body>
 
 </html>
