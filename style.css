@@ -60,3 +60,42 @@ footer {
     padding: 1.5rem;
     margin-top: 2rem;
 }
+.form {
+    max-width: 500px;
+    margin: auto;
+}
+
+/* separa todo */
+.form label {
+    display: block;
+    margin-top: 10px;
+}
+
+.form input,
+.form select,
+.form textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* separa secciones */
+.form div {
+    margin-bottom: 15px;
+}
+
+/* botón */
+.form button {
+    width: 100%;
+    padding: 10px;
+    background: #444;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.form button:hover {
+    background: #ff6b35;
+}
