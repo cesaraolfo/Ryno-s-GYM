@@ -106,6 +106,81 @@
         <p><a href="mail_to:csaldanaesquivel@gmal.com">Email: csaldanaesquivel@gmal.com</a></p>
         
     </footer>
+        <form class="form" action="https://echo.htmlacademy.ru/" method="get">
+
+        <div class="user">
+            <ul class="user-info">
+                <li class="user-info__item">
+                    <label for="name">Nombre completo</label>
+                    <input type="text" name="name" id="name" placeholder="Escriba su nombre completo" required>
+                </li>
+                <li class="user-info__item">
+                    <label for="email">E-mail</label>
+                    <input type="email" name="email" id="email" placeholder="Escriba su correo electrónico" required>
+                </li>
+            </ul>
+
+            <ul class="address-date">
+                <li class="user-info__item">
+                    <label for="address">Su dirección</label>
+                    <input type="text" name="address" id="address" placeholder="Escriba su dirección">
+                </li>
+                <li class="user-info__item">
+                    <label for="date">Designar fecha de entrega</label>
+                    <input type="date" name="date" id="date">
+                </li>
+            </ul>
+        </div>
+
+        <div class="delivery">
+            <h3 class="delivery__title">Elija el tipo de entrega</h3>
+            <ul class="delivery-info">
+                <li class="delivery-info__item">
+                    <label for="courier">Mensajero</label>
+                    <input type="radio" name="delivery" id="courier" value="courier">
+                </li>
+                <li class="delivery-info__item">
+                    <label for="sam">Retiro presencial</label>
+                    <input type="radio" name="delivery" id="sam" value="pickup">
+                </li>
+                <li class="delivery-info__item">
+                    <label for="pochta">Mail</label>
+                    <input type="radio" name="delivery" id="pochta" value="mail">
+                </li>
+            </ul>
+
+            <h3 class="delivery__title">Elige servicios adicionales</h3>
+            <ul class="delivery-info">
+                <li class="delivery-info__item">
+                    <label for="dop1">Entrega de mensajería urgente</label>
+                    <input type="checkbox" name="extra1" id="dop1">
+                </li>
+                <li class="delivery-info__item">
+                    <label for="dop2">Alquiler de cargadores</label>
+                    <input type="checkbox" name="extra2" id="dop2">
+                </li>
+                <li class="delivery-info__item">
+                    <label for="dop3">Embalaje protegido</label>
+                    <input type="checkbox" name="extra3" id="dop3">
+                </li>
+            </ul>
+        </div>
+
+        <div class="select">
+            <h3 class="select__title">Deja un comentario y elige un tipo de pago</h3>
+
+            <select name="payment">
+                <option value="online">Online</option>
+                <option value="card_delivery">Tarjeta al momento de la entrega</option>
+                <option value="cash">Efectivo al momento de la entrega</option>
+            </select>
+
+            <label for="comment">Deja un comentario aquí</label>
+            <textarea name="comment" id="comment" cols="30" rows="10" placeholder="Tu comentario"></textarea>
+        </div>
+
+        <button type="submit">¡Enviar!</button>
+    </form>
 </body>
 
 </html>
